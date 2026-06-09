@@ -1,0 +1,15 @@
+{
+  "title": "Professor Challenger #1: The Lost World",
+  "shortTitle": "The Lost World",
+  "author": "Arthur Conan Doyle",
+  "year": 1912,
+  "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-lost-world",
+  "words": 75964,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/TheLostWorld",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Lost_World_(Doyle_novel)",
+  "blurb": "foo",
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
+}
